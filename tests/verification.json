@@ -1,0 +1,55 @@
+{
+  "kitCopiesByteIdentical": {
+    "vendor/makefun-game.ts": true,
+    "LICENSE": true
+  },
+  "twoRunsByteIdentical": true,
+  "outputFiles": 20,
+  "dossierBytes": 596706,
+  "dossierSha256": "9b18fcfca5dce01a621f7d25bf9baca9c4fe7519fbb1e6d473e1bf4bd0db17a3",
+  "runSeconds": [
+    0.271,
+    0.2508
+  ],
+  "gameFilesAndDirectories": 16,
+  "gameBytes": 77883,
+  "sourceBytes": 77883,
+  "javascriptParses": true,
+  "localReferencesOnly": true,
+  "screenshots": [
+    {
+      "name": "1-cover.jpg",
+      "query": "?shot=explore&seed=17",
+      "width": 1280,
+      "height": 800,
+      "bytes": 111095,
+      "sha256": "719b7dee8e0b9da95d18299eb4d42400f663db2bf4ee736a117cacff051850f5"
+    },
+    {
+      "name": "2-planet.jpg",
+      "query": "?shot=planet&seed=17",
+      "width": 1280,
+      "height": 800,
+      "bytes": 98539,
+      "sha256": "02655ee2e8b5cc76bcb6ab13469df7dc908b26f5a0f592cc5eda14360c1616df"
+    },
+    {
+      "name": "3-galaxy.jpg",
+      "query": "?shot=map&seed=17",
+      "width": 1280,
+      "height": 800,
+      "bytes": 81592,
+      "sha256": "a22d06e09e2835c7d03be21b6e87ba0a94715b791def5d90c333ee39fcde0127"
+    },
+    {
+      "name": "4-journal.jpg",
+      "query": "?shot=journal&seed=17",
+      "width": 1280,
+      "height": 800,
+      "bytes": 95638,
+      "sha256": "18a61c27f901b5496258c4f45d8dce281d2429e9b70d191998c8fe423613cbd9"
+    }
+  ],
+  "kitCheckRun": false,
+  "submitted": false
+}
