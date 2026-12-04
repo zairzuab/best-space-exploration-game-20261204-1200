@@ -1,0 +1,261 @@
+{
+  "passed": true,
+  "errors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "storageUnavailablePlayable": true,
+  "finished": true,
+  "allNineVisited": true,
+  "allEightResearchableDestinationsDecoded": true,
+  "allSixMissionsClaimed": true,
+  "allFourUpgradeTypesInstalled": true,
+  "saveReloadContinue": true,
+  "checkpoints": [
+    {
+      "name": "new game, tutorial and drift",
+      "location": 0,
+      "resources": {
+        "fuel": 85,
+        "energy": 100,
+        "minerals": 18,
+        "crystals": 2,
+        "data": 0,
+        "artifacts": 0
+      },
+      "upgrades": {
+        "scanner": 1,
+        "engines": 1,
+        "storage": 1,
+        "hull": 1
+      },
+      "researched": [],
+      "time": 0
+    },
+    {
+      "name": "first mission, scanner/drive/storage upgrades, save/reload/continue",
+      "location": 1,
+      "resources": {
+        "fuel": 100,
+        "energy": 60,
+        "minerals": 20,
+        "crystals": 9,
+        "data": 10,
+        "artifacts": 1
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 1
+      },
+      "researched": [
+        "1"
+      ],
+      "time": 27
+    },
+    {
+      "name": "surveyed 1",
+      "location": 1,
+      "resources": {
+        "fuel": 100,
+        "energy": 60,
+        "minerals": 20,
+        "crystals": 9,
+        "data": 10,
+        "artifacts": 1
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 1
+      },
+      "researched": [
+        "1"
+      ],
+      "time": 27
+    },
+    {
+      "name": "surveyed 2",
+      "location": 2,
+      "resources": {
+        "fuel": 118,
+        "energy": 55,
+        "minerals": 56,
+        "crystals": 21,
+        "data": 40,
+        "artifacts": 2
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 2
+      },
+      "researched": [
+        "1",
+        "2"
+      ],
+      "time": 51
+    },
+    {
+      "name": "surveyed 3",
+      "location": 3,
+      "resources": {
+        "fuel": 140,
+        "energy": 90,
+        "minerals": 151,
+        "crystals": 31,
+        "data": 54,
+        "artifacts": 3
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 2
+      },
+      "researched": [
+        "1",
+        "2",
+        "3"
+      ],
+      "time": 75
+    },
+    {
+      "name": "surveyed 4",
+      "location": 4,
+      "resources": {
+        "fuel": 140,
+        "energy": 50,
+        "minerals": 180,
+        "crystals": 41,
+        "data": 68,
+        "artifacts": 4
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 2
+      },
+      "researched": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "time": 94
+    },
+    {
+      "name": "surveyed 5",
+      "location": 5,
+      "resources": {
+        "fuel": 140,
+        "energy": 45,
+        "minerals": 180,
+        "crystals": 51,
+        "data": 82,
+        "artifacts": 5
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 2
+      },
+      "researched": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "time": 117
+    },
+    {
+      "name": "surveyed 6",
+      "location": 6,
+      "resources": {
+        "fuel": 140,
+        "energy": 40,
+        "minerals": 180,
+        "crystals": 61,
+        "data": 96,
+        "artifacts": 6
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 2
+      },
+      "researched": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "time": 140
+    },
+    {
+      "name": "surveyed 7",
+      "location": 7,
+      "resources": {
+        "fuel": 140,
+        "energy": 60,
+        "minerals": 180,
+        "crystals": 71,
+        "data": 110,
+        "artifacts": 7
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 2
+      },
+      "researched": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "time": 166
+    },
+    {
+      "name": "surveyed 8",
+      "location": 8,
+      "resources": {
+        "fuel": 140,
+        "energy": 55,
+        "minerals": 180,
+        "crystals": 101,
+        "data": 124,
+        "artifacts": 8
+      },
+      "upgrades": {
+        "scanner": 2,
+        "engines": 2,
+        "storage": 2,
+        "hull": 2
+      },
+      "researched": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "time": 190
+    }
+  ]
+}
