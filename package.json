@@ -1,0 +1,12 @@
+{
+  "name": "voidwalker-echoes-of-the-unknown",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An original offline space exploration odyssey. No dependencies or build step.",
+  "scripts": {
+    "start": "node serve.ts",
+    "capture": "node tests/capture.cjs",
+    "test": "node tests/playthrough.cjs"
+  }
+}
