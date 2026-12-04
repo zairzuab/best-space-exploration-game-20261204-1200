@@ -1,0 +1,6 @@
+[
+  {"name":"1-cover.jpg","query":"?shot=explore&seed=17"},
+  {"name":"2-planet.jpg","query":"?shot=planet&seed=17"},
+  {"name":"3-galaxy.jpg","query":"?shot=map&seed=17"},
+  {"name":"4-journal.jpg","query":"?shot=journal&seed=17"}
+]
