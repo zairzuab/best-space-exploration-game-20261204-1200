@@ -1,0 +1,237 @@
+{
+  "errors": [],
+  "externalRequests": [],
+  "reports": [
+    {
+      "name": "1-cover.jpg",
+      "geometry": [
+        {
+          "selector": ".target-panel",
+          "x": 310,
+          "y": 624,
+          "width": 656,
+          "height": 99,
+          "bottom": 723,
+          "overflow": false
+        },
+        {
+          "selector": ".bottom-nav",
+          "x": 32,
+          "y": 728,
+          "width": 1216,
+          "height": 51,
+          "bottom": 779,
+          "overflow": false
+        },
+        {
+          "selector": ".discovery-log",
+          "x": 1004,
+          "y": 137,
+          "width": 244,
+          "height": 474.875,
+          "bottom": 611.875,
+          "overflow": false
+        },
+        {
+          "selector": ".mission-peek",
+          "x": 38,
+          "y": 274,
+          "width": 224,
+          "height": 199.15625,
+          "bottom": 473.15625,
+          "overflow": false
+        },
+        {
+          "selector": ".telemetry",
+          "x": 38,
+          "y": 484,
+          "width": 220,
+          "height": 122,
+          "bottom": 606,
+          "overflow": false
+        },
+        {
+          "selector": ".flight-hint",
+          "x": 328,
+          "y": 603,
+          "width": 372.28125,
+          "height": 10,
+          "bottom": 613,
+          "overflow": false
+        },
+        {
+          "selector": ".scan-status",
+          "x": 565,
+          "y": 570,
+          "width": 330,
+          "height": 24,
+          "bottom": 594,
+          "overflow": false
+        }
+      ],
+      "gameErrors": []
+    },
+    {
+      "name": "2-planet.jpg",
+      "geometry": [
+        {
+          "selector": ".target-panel",
+          "x": 310,
+          "y": 633,
+          "width": 656,
+          "height": 87,
+          "bottom": 720,
+          "overflow": false
+        },
+        {
+          "selector": ".surface-sites",
+          "x": 302,
+          "y": 578,
+          "width": 633,
+          "height": 47,
+          "bottom": 625,
+          "overflow": false
+        },
+        {
+          "selector": ".bottom-nav",
+          "x": 32,
+          "y": 728,
+          "width": 1216,
+          "height": 51,
+          "bottom": 779,
+          "overflow": false
+        },
+        {
+          "selector": ".discovery-log",
+          "x": 1004,
+          "y": 137,
+          "width": 244,
+          "height": 491.375,
+          "bottom": 628.375,
+          "overflow": false
+        },
+        {
+          "selector": ".mission-peek",
+          "x": 38,
+          "y": 274,
+          "width": 224,
+          "height": 199.15625,
+          "bottom": 473.15625,
+          "overflow": false
+        },
+        {
+          "selector": ".telemetry",
+          "x": 38,
+          "y": 484,
+          "width": 220,
+          "height": 122,
+          "bottom": 606,
+          "overflow": false
+        },
+        {
+          "selector": ".flight-hint",
+          "x": 340,
+          "y": 203,
+          "width": 359.4375,
+          "height": 10,
+          "bottom": 213,
+          "overflow": false
+        }
+      ],
+      "gameErrors": []
+    },
+    {
+      "name": "3-galaxy.jpg",
+      "geometry": [
+        {
+          "selector": ".bottom-nav",
+          "x": 32,
+          "y": 728,
+          "width": 1216,
+          "height": 51,
+          "bottom": 779,
+          "overflow": false
+        },
+        {
+          "selector": ".map-info",
+          "x": 998,
+          "y": 137,
+          "width": 250,
+          "height": 431.484375,
+          "bottom": 568.484375,
+          "overflow": false
+        }
+      ],
+      "gameErrors": []
+    },
+    {
+      "name": "4-journal.jpg",
+      "geometry": [
+        {
+          "selector": ".bottom-nav",
+          "x": 32,
+          "y": 728,
+          "width": 1216,
+          "height": 51,
+          "bottom": 779,
+          "overflow": false
+        },
+        {
+          "selector": ".wide-panel",
+          "x": 38,
+          "y": 222,
+          "width": 1204,
+          "height": 480,
+          "bottom": 702,
+          "overflow": false
+        },
+        {
+          "selector": ".upgrade-mini",
+          "x": 932,
+          "y": 258,
+          "width": 285,
+          "height": 101,
+          "bottom": 359,
+          "overflow": false
+        },
+        {
+          "selector": ".upgrade-mini",
+          "x": 932,
+          "y": 359,
+          "width": 285,
+          "height": 101,
+          "bottom": 460,
+          "overflow": false
+        },
+        {
+          "selector": ".upgrade-mini",
+          "x": 932,
+          "y": 460,
+          "width": 285,
+          "height": 101,
+          "bottom": 561,
+          "overflow": false
+        },
+        {
+          "selector": ".upgrade-mini",
+          "x": 932,
+          "y": 561,
+          "width": 285,
+          "height": 101,
+          "bottom": 662,
+          "overflow": false
+        },
+        {
+          "selector": ".journal-feature",
+          "x": 401,
+          "y": 247,
+          "width": 503,
+          "height": 221.1875,
+          "bottom": 468.1875,
+          "overflow": false
+        }
+      ],
+      "gameErrors": []
+    }
+  ]
+}
